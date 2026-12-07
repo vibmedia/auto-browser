@@ -1,1 +1,1 @@
-{"NetworkPredictionOptions": 2}
+{"NetworkPredictionOptions": 2, "WebRtcIPHandling": "disable_non_proxied_udp"}
